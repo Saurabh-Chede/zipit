@@ -1,0 +1,51 @@
+:root {
+  --sidebar-w: 72px;
+  --sidebar-expanded-w: 250px;
+}
+
+/* ---------- App Layout ---------- */
+.app {
+  display: flex;
+  min-height: 100vh;
+
+}
+
+.app::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Edge */
+}
+
+html,
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* ---------- Main Content ---------- */
+.main {
+  flex: 1;
+  margin-left: var(--sidebar-w);
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* IMPORTANT:
+   Do not change main margin on sidebar hover.
+   Sidebar expands over the content instead.
+*/
+
+
+/* ---------- Mobile ---------- */
+@media (max-width: 720px) {
+  :root {
+    --sidebar-w: 0px;
+  }
+
+}
