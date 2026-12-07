@@ -4292,7 +4292,7 @@ export default function LandingPage() {
       </Reveal> */}
 
       {/* CTA */}
-      <Reveal
+      {/* <Reveal
         className="relative isolate w-full overflow-hidden bg-[radial-gradient(85%_150%_at_85%_100%,#ff5a1f_0%,#ff8a3d_28%,#ffb88a_52%,#ffe6d3_78%,#ffffff_100%)] py-[clamp(56px,8vw,96px)]"
       >
         <div className={container}>
@@ -4316,7 +4316,7 @@ export default function LandingPage() {
             </div>
           </div>
         </div>
-      </Reveal>
+      </Reveal> */}
 
       {/* Footer */}
       <footer className="relative border-t border-[#ebe7f8] bg-[linear-gradient(180deg,#faf9ff_0%,#f4f1ff_100%)] text-sm leading-6 text-[#5b6079]">
